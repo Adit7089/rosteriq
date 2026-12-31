@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+
+# Frontend dependencies
+node_modules/
+.next/
+
+# Local application data
+data/players.json
+data/matches.json
+
+# Application logs
+*.log
