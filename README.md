@@ -1,4 +1,4 @@
-# Roster IQ
+# RosterIQ
 
 An intelligent cricke tteam management platform designed to simplify player availability, match scheduling, team selection, and performance tracking.
 
